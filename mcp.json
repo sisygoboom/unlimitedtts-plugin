@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "unlimitedtts": {
+      "url": "https://mcp.unlimitedtts.com/mcp",
+      "headers": {
+        "X-UnlimitedTTS-Auth": "required"
+      },
+      "auth": {
+        "CLIENT_ID": "grok-production",
+        "scopes": [
+          "tts:use"
+        ]
+      }
+    }
+  }
+}

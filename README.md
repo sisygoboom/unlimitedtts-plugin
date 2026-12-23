@@ -1,4 +1,4 @@
-# UnlimitedTTS for Grok Bot and Cursor
+# UnlimitedTTS for Grok, Grok Bot and Cursor
 
 Search [UnlimitedTTS](https://unlimitedtts.com) voices and turn text into expressive MP3 narration. Ask for a tone such as sad or excited, then listen to or download the recording.
 

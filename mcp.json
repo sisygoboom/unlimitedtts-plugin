@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "unlimitedtts": {
-      "url": "https://mcp.unlimitedtts.com/mcp",
+      "url": "https://mcp.unlimitedtts.com/mcp?auth=required",
       "headers": {
         "X-UnlimitedTTS-Auth": "required"
       },

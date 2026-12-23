@@ -1,0 +1,16 @@
+{
+  "name": "unlimitedtts-plugins",
+  "owner": {
+    "name": "UnlimitedTTS"
+  },
+  "metadata": {
+    "description": "UnlimitedTTS subscription speech tools and narration skills."
+  },
+  "plugins": [
+    {
+      "name": "unlimitedtts",
+      "description": "Search UnlimitedTTS voices, narrate text with your subscription, and retrieve temporary MP3 links.",
+      "source": "./"
+    }
+  ]
+}

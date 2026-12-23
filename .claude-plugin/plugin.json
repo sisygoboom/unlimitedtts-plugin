@@ -1,0 +1,15 @@
+{
+  "name": "unlimitedtts",
+  "version": "1.0.0",
+  "description": "Search UnlimitedTTS voices, narrate text with your subscription, and retrieve temporary MP3 links.",
+  "author": {
+    "name": "UnlimitedTTS"
+  },
+  "homepage": "https://unlimitedtts.com",
+  "mcpServers": {
+    "unlimitedtts": {
+      "type": "http",
+      "url": "https://mcp.unlimitedtts.com/mcp?auth=required"
+    }
+  }
+}

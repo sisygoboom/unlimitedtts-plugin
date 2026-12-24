@@ -53,6 +53,10 @@ The server provides four tools: `tts_voices`, `tts_create`, `tts_status` and `tt
 
 Remove access at any time from your UnlimitedTTS account settings.
 
+## Privacy and support
+
+Read the [privacy policy](https://unlimitedtts.com/privacy/). For help, visit [UnlimitedTTS support](https://unlimitedtts.com/support/) or email support@unlimitedtts.com.
+
 ## License
 
 [MIT](LICENSE). This covers the plugin files. The UnlimitedTTS service has its own terms.

@@ -20,6 +20,10 @@ Then run `/mcp`, choose UnlimitedTTS and sign in.
 
 Add `https://mcp.unlimitedtts.com/mcp?auth=required` as a custom connector, then press **Connect** and sign in. This adds the voice and recording tools without the narration skill.
 
+### Other AI apps
+
+[INSTALL.md](INSTALL.md) has links and settings for VS Code, Cursor, OpenCode, Perplexity, TypingMind, LM Studio, Goose and more.
+
 ## Usage
 
 Creating audio uses your UnlimitedTTS plan's speech quota.
@@ -40,6 +44,8 @@ Finished recordings come back as a temporary MP3 link. Anyone with the link can 
 | `skills/narrate` | How to pick voices, add delivery cues and follow a recording |
 | `.claude-plugin` | Claude plugin manifest, server address and marketplace listing |
 | `.cursor-plugin`, `.grok-plugin` | Plugin manifests |
+| `agent-plugin` | The same skill and server address in the open Agent Plugins format, for Kiro and other apps that read it |
+| `INSTALL.md` | Setup for other AI apps |
 
 The server provides four tools: `tts_voices`, `tts_create`, `tts_status` and `tts_cancel`.
 

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "unlimitedtts",
+  "version": "1.0.0",
+  "description": "Search UnlimitedTTS voices, narrate text with your subscription, and retrieve temporary MP3 links.",
+  "author": {
+    "name": "UnlimitedTTS",
+    "url": "https://unlimitedtts.com"
+  },
+  "homepage": "https://unlimitedtts.com",
+  "repository": "https://github.com/sisygoboom/unlimitedtts-plugin",
+  "license": "MIT",
+  "keywords": [
+    "text to speech",
+    "tts",
+    "narrate",
+    "narration",
+    "voiceover",
+    "voice",
+    "read aloud",
+    "mp3",
+    "audio"
+  ]
+}

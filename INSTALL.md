@@ -23,7 +23,7 @@ Paste the link into your browser's address bar.
 goose://extension?type=streamable_http&url=https%3A%2F%2Fmcp.unlimitedtts.com%2Fmcp%3Fauth%3Drequired&id=unlimitedtts&name=UnlimitedTTS&description=Turn%20text%20into%20natural%20speech%20with%20your%20UnlimitedTTS%20plan
 ```
 
-**LM Studio:** press Add. In a chat, open Integrations (the hammer), switch on mcp/unlimitedtts, then choose Authenticate.
+**LM Studio:** press Add. In a chat, open Integrations (the hammer), switch on mcp/unlimitedtts, then choose Authenticate. LM Studio 0.4.32 on Mac has a fault that stops sign-in finishing after you choose Allow. If that happens, update LM Studio and try again.
 
 ```text
 lmstudio://add_mcp?name=unlimitedtts&config=eyJ1cmwiOiJodHRwczovL21jcC51bmxpbWl0ZWR0dHMuY29tL21jcD9hdXRoPXJlcXVpcmVkIn0%3D
